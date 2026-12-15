@@ -1,0 +1,18 @@
+{
+  "programIndex": 1165,
+  "programDetails": 307,
+  "courseIndex": 9525,
+  "courseIndexByLevel": {
+    "undergraduate": 4998,
+    "graduate": 4527
+  },
+  "creditEvidence": 2377,
+  "creditConflicts": 12,
+  "programReferenceCourses": 3309,
+  "encodedGroups": 58,
+  "referenceGroups": 2793,
+  "individualCourseDetails": 63,
+  "individualCourseDescriptions": 62,
+  "individualDependencyReviewed": 58,
+  "individualUnmappedDependencyRecords": 3
+}
