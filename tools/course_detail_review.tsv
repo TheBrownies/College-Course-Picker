@@ -1,0 +1,63 @@
+CHEM 132	Descriptive and theoretical general chemistry: intermolecular interactions, kinetics, equilibrium, acids and bases, thermodynamics, electrochemistry and coordination compounds.	pre:CHEM 122|CHEM 128;co:CHEM 133	C or better in prerequisite; CHEM 133 corequisite.
+AC 101	Foundations of programming, computational problem solving, algorithms, elementary data structures and responsible software use, practiced through projects.		
+AC 102	Advanced applied programming, object-oriented techniques, databases, algorithms, distributed and cloud systems, and introductory machine learning.		
+AC 103	Applied computing across emerging technologies, including practical analysis and visualization tools and their societal and ethical implications.		
+AC 104	Hands-on coding for non-engineers using Python, data tools, APIs and automation in robotics, immersive technology and prototyping.		
+AC 202	Construction of responsive websites using HTML, CSS, JavaScript, accessibility practices, search optimization and collaborative version control.	pre:AC 101|AC 102	
+AC 211	Cloud-service models and deployment, relational and nonrelational databases, and data management in cloud environments.	pre:AC 101|AC 102	
+COSC 101	Structured programming, algorithms, conditional logic, loops, functions, arrays, testing and documentation.		
+COSC 230	Digital logic, binary arithmetic, processor architecture, memory and parallel computing as they relate to software.	pre:COSC 102	C or better; required COSC 102 is not listed in current directory.
+COSC 360	C systems programming, process and memory organization, files, system calls, assembly and communication between processes.	pre:COSC 303|COSC 308|ECE 351|ECE 357;pre:COSC 230|ECE 256	C or better in the qualifying prerequisite courses.
+COSC 366	Computer security principles, threat analysis, cryptography, secure software and operating systems, networks and human factors.	pre:COSC 202;pre:ECE 256|COSC 230	C or better; required COSC 202 is not listed in current directory.
+COSC 401	Professional computing design projects integrating ethics, technical design methods and contemporary computing practices.	pre:COSC 360|COSC 367	C or better in the prerequisite.
+EF 151	Calculus-based mechanics, forces, momentum and energy, with engineering design, teamwork and technical presentations.	co:MATH 132|MATH 141	Math at this level or higher; majors restricted to Tickle College of Engineering or biosystems engineering. Higher-level alternatives require confirmation.
+EF 152	Calculus-based rotational mechanics, waves, fluids, thermal physics and electromagnetic concepts alongside engineering collaboration and communication.	pre:EF 151|EF 142;co:MATH 142|MATH 148;co:EF 105|COSC 101|COSC 102	C or better in physics prerequisite; restricted to engineering or biosystems engineering majors. COSC 102 not listed.
+ME 202	Engineering statics, truss and frame analysis, centroids, section geometry and inertial properties.	co:EF 152|EF 158;co:MATH 142|MATH 148	Restricted to Tickle College of Engineering or biosystems engineering majors.
+ME 231	Rigid-body motion and dynamics, inertia, forces, energy, impulse and momentum.	pre:ME 202;pre:EF 152|EF 158	C or better in qualifying prerequisites; engineering or biosystems engineering major.
+ME 321	Mechanical behavior of materials, stress, strain, axial loading, shaft torsion and beam bending.	pre:ME 202;pre:MATH 142|MATH 148	C or better in prerequisites; engineering or biosystems engineering major.
+ME 344	Conduction, thermal radiation, and natural and forced convection in heat transfer.	pre:AE 341|AE 347	Restricted to aerospace, biomedical or mechanical engineering majors. The ME 331 / ME 391 / ME 397 prerequisite punctuation is ambiguous; verify the required combination in the official source.
+ME 366	Computer-assisted engineering and manufacturing methods for mechanical components and systems.	pre:ME 321|MSE 302	C or better; aerospace, biomedical, materials science or mechanical engineering major.
+ME 449	Engineering experiments, standards, data evaluation, technical reporting and drawing conclusions.	pre:ME 321,ME 344,ME 345;pre:ENGL 102|ENGL 112|ENGL 132|ENGL 298	Restricted to aerospace, biomedical or mechanical engineering majors.
+ECE 201	Circuit laws, sources, passive components, network-analysis methods, operational amplifiers and transient behavior.	pre:EF 152|EF 158;pre:MATH 142|MATH 148;co:MATH 231	C or better in prerequisites.
+CE 205	Technical writing and presentations for engineering, including time management and professional deadlines.	pre:EF 142|EF 151|EF 157;pre:ENGL 102|ENGL 112|ENGL 132|ENGL 298	Civil or environmental engineering majors; sophomore standing or higher.
+CE 210	Surveying and civil-engineering spatial data, measurement error, digital drafting, GPS and geographic information systems.		Civil or environmental engineering majors; sophomore standing or higher.
+MATH 141	Differential calculus of one variable, with applications in mathematics, science and engineering.	pre:MATH 130	C or better; review catalog placement alternatives.
+MATH 142	Single-variable integral calculus and applied integration techniques.	pre:MATH 132|MATH 141|MATH 147	
+MATH 231	Methods for solving ordinary differential equations, including first-order and linear constant-coefficient equations and Laplace transforms.	pre:MATH 142|MATH 148	
+MATH 241	Multivariable calculus, spatial analytic geometry, partial derivatives, multiple integrals and introductory vector calculus.	pre:MATH 142|MATH 148	
+MUCO 215	Western art music from medieval to twentieth-century traditions, emphasizing historical context, sound, style and cultural identity.	pre:MUCO 110|MUCO 115|MUCO 120|MUCO 125|MUCO 350	
+MUCO 290	Music and expressive culture worldwide, including identity, migration, memory, community and relationships to politics and power.		
+MUTH 110	Foundational music theory through nonchord tones and six-four chords, with analysis, composition and improvisation.		Music-theory placement assessment recommended, not a mandatory course prerequisite.
+MUTH 120	Common-practice harmonic theory through secondary dominants and modulation, with analysis and creative exercises.	pre:MUTH 110	
+MUTH 130	Aural skills: melody sight-singing, scale and interval recognition, triads and simple melodic dictation.	co:MUKB 110	
+MUTH 140	Extended sight-singing, harmonic interval recognition, cadences and melodic dictation.	pre:MUTH 130	
+MUTH 210	Chromatic harmony and modulation through analysis, composition and improvisation.	pre:MUTH 120	
+MUTH 230	Sight-singing, seventh-chord identification, and melodic and harmonic dictation.	pre:MUTH 140	
+MUEN 312	Practical Balinese gamelan performance, instrumentation, technique and Indonesian cultural context, suitable for beginners.		
+NURS 201	Nursing history, evidence-based care, clinical judgment, therapeutic communication, patient-centered practice and social determinants of health.	co:NURS 219	BSN nursing major; sophomore standing or higher.
+NURS 320	Disease processes and their effects on human health, taught using evidence-based practice and clinical cases.		BSN nursing major on RN track.
+NURS 350	Health informatics for registered nurses, including patient safety, communications, knowledge management and clinical decision support.		BSN nursing major on RN track.
+ACCT 200	Survey of accounting and interpretation of financial statements for business decisions.		
+ACCT 203	Financial accounting concepts and financial-statement preparation, including how accounting supports decisions and the profession.		
+ECON 201	Microeconomic and macroeconomic principles including firms, consumer decisions, markets, national income, banking, fiscal and monetary policy and international economics.		
+ECON 211	Microeconomic market analysis, firms, consumer decisions and introductory game theory.		Restricted to eligible majors in designated business, economics, agricultural economics and public-affairs programs.
+FINC 300	Introductory survey of core finance concepts.	pre:ACCT 200|ACCT 203;pre:MGT 201|MGT 202	Junior standing or higher.
+BUAD 100	Orientation to business study, academic and career preparation, and professional development.		Haslam College of Business majors.
+MGT 201	Business and management fundamentals for non-majors, including leadership, organizational design and career paths.		
+MARK 300	Strategic coordination of business functions to serve customers and improve long-term organizational performance.	pre:MGT 201|MGT 202	Junior standing or higher.
+PSYC 110	Foundations of psychological approaches to understanding human behavior and experience.		
+PSYC 117			Chancellor’s Honors Program participation recommended. Individual catalog entry did not contain a narrative description.
+POLS 101	American national political institutions and processes, constitutional structure, elections, executive, legislative and judicial branches.		
+POLS 102	Comparative and global political institutions and the foundations of political science.		
+STAT 201	Descriptive statistics, probability, sampling, inference, regression, categorical associations and applied statistical computing.		
+ART 101	Design principles across creative media through studio practice, lectures, discussion and contemporary-art analysis.		
+BIOL 150	Organismal and ecological biology for science majors, emphasizing evolution, biological systems, energy, information and structure-function relationships.		
+BIOL 159	Biological research skills: scientific literature, experiment design, data analysis, interpretation and oral and written reporting.		BIOL 150 or BIOL 160 or equivalent is recommended preparation, not a mandatory prerequisite.
+BIOL 160	Cellular and molecular biology for science majors, emphasizing living systems, evolution, information flow and energy.		
+BIOL 240	Classical and molecular genetics, heredity, gene expression, population genetics and analytical problem solving.	pre:BIOL 113|BIOL 160|CBE 235;co:CHEM 132,CHEM 133	Equivalent preparation permitted; verify eligibility.
+CHEM 122	General chemistry foundations: atomic structure, bonds, molecular geometry, solution calculations, gases, stoichiometry and chemical energy.	pre:MATH 119;co:CHEM 123	Prerequisite alternative: ACT Math at least 25 or SAT Math at least 620.
+CHEM 123	Introductory chemistry laboratory applying CHEM 122 concepts through reaction measurements and data analysis.	co:CHEM 122	
+CHEM 133	General chemistry II laboratory experiments on intermolecular forces, solutions, kinetics, equilibrium, acids and bases, and thermodynamics.	pre:CHEM 123|CHEM 128;co:CHEM 132	C or better in the prerequisite.
+EEB 425	Climate-change effects on biodiversity, proposed responses and public communication of biological climate science.	pre:ENGL 102|ENGL 112|ENGL 132|ENGL 298;pre:BIOL 260,BIOL 269	
+EEB 451	Research ethics in biological science, including resource allocation, vulnerable populations, animal research, intellectual property, genetics and conservation.	pre:ENGL 102|ENGL 112|ENGL 132|ENGL 298	
+CMST 210	Public speech preparation and delivery, research, organization, persuasive reasoning, audience adaptation and evaluation.		
