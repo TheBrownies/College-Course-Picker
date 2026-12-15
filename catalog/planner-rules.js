@@ -6,6 +6,17 @@ const VERIFIED_RELATIONS=[
  {type:'same',a:'PERS 261',b:'ASST 261',verified:true,source:'https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=368487',note:'Catalog cross-listing.'},
  {type:'same',a:'PERS 262',b:'ASST 262',verified:true,source:'https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=368488',note:'Catalog cross-listing.'},
  {type:'exclusive',a:'EEB 330',b:'EEB 330S',verified:true,source:'https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367272',note:'Only one version may receive credit.'},
+ {"type":"same","a":"EEB 250","b":"ANTH 250","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370756","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 250","b":"NURS 250","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370756","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 251","b":"ANTH 251","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370757","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 251","b":"NURS 251","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370757","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 305","b":"ANTH 305","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367270","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 413","b":"UNST 413","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367280","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 370","b":"PSYC 370","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367275","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 406","b":"MATH 405","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369033","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 454","b":"PSYC 454","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369019","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 479","b":"MICR 479","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370758","note":"Official catalog cross-listing; one course per cross-list group."},
+ {"type":"same","a":"EEB 459","b":"PSYC 459","verified":true,"source":"https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367286","note":"Official catalog cross-listing; one course per cross-list group."},
  ...['MATH 132','MATH 141','MATH 147','MATH 152'].map(b=>({type:'priorGrade',a:'MATH 125',b,verified:true,source:'https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367962',note:'Credit for MATH 125 is not available after a C or better in this calculus course.'}))
 ];
 const GRADE_OPTIONS=['','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F','P','NP','S','U','W','I'];
