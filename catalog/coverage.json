@@ -11,8 +11,12 @@
   "programReferenceCourses": 3309,
   "encodedGroups": 58,
   "referenceGroups": 2793,
-  "individualCourseDetails": 63,
-  "individualCourseDescriptions": 62,
-  "individualDependencyReviewed": 58,
-  "individualUnmappedDependencyRecords": 3
+  "individualCourseDetails": 136,
+  "individualCourseDescriptions": 135,
+  "individualDependencyReviewed": 129,
+  "individualUnmappedDependencyRecords": 5,
+  "plannerCourseRecords": 1965,
+  "plannerCourseDescriptions": 203,
+  "plannerEnrollmentReviewed": 254,
+  "courseCreditsKnown": 2387
 }

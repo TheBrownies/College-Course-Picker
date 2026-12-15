@@ -1,0 +1,1608 @@
+{
+  "catalogYear": "2026-2027",
+  "scope": "Undergraduate EEB, including five authoritative cross-list records",
+  "reviewedDate": "2026-12-15",
+  "records": [
+    {
+      "code": "EEB 205",
+      "catalogKey": "56:369977",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Practical foundations of ecological and evolutionary research, including evidence evaluation, scientific communication, case studies and research opportunities.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369977",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369977",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 250",
+      "catalogKey": "56:370756",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Human anatomical structures, their functions and clinical relevance.",
+      "prerequisites": [
+        [
+          "BIOL 101|BIOL 102|BIOL 150,BIOL 159|BIOL 160,BIOL 159",
+          null
+        ]
+      ],
+      "corequisites": [
+        [
+          "EEB 251",
+          null
+        ]
+      ],
+      "note": "Cross-listed with ANTH 250 and NURS 250.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370756",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370756",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "ANTH 250",
+        "NURS 250"
+      ]
+    },
+    {
+      "code": "EEB 251",
+      "catalogKey": "56:370757",
+      "credits": [
+        1,
+        1
+      ],
+      "description": "Anatomical terminology, spatial relationships and clinical applications using models and human cadavers.",
+      "prerequisites": [
+        [
+          "BIOL 101|BIOL 102|BIOL 150,BIOL 159|BIOL 160,BIOL 159",
+          null
+        ]
+      ],
+      "corequisites": [
+        [
+          "EEB 250",
+          null
+        ]
+      ],
+      "note": "Cross-listed with ANTH 251 and NURS 251. Three laboratory hours.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370757",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370757",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "ANTH 251",
+        "NURS 251"
+      ]
+    },
+    {
+      "code": "EEB 304",
+      "catalogKey": "56:367269",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Plants in human culture and civilization, including crop domestication and the history of cultivated plants.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Course description excludes credit toward the EEB concentration; program list includes it. Written advisor approval needed before counting it. Occasional field trips.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367269",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367269",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 305",
+      "catalogKey": "56:367270",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolutionary biology as a vehicle for examining the scientific process and debates within science and society.",
+      "prerequisites": [
+        [
+          "ANTH 110|BIOL 101,BIOL 102|BIOL 113,BIOL 114,BIOL 115|BIOL 150",
+          "Approved equivalent biology preparation (confirm with UTK)"
+        ],
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with ANTH 305; may not count toward the EEB concentration. Approved equivalent biology preparation allowed.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367270",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367270",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "ANTH 305"
+      ]
+    },
+    {
+      "code": "EEB 306",
+      "catalogKey": "56:367271",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ecological controversies and their scientific, social and economic dimensions.",
+      "prerequisites": [
+        [
+          "BIOL 101,BIOL 102|BIOL 113,BIOL 114,BIOL 115|BIOL 150",
+          "Approved equivalent biology preparation (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "May not count toward the EEB concentration. Approved equivalent biology preparation allowed.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367271",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367271",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 310",
+      "catalogKey": "56:369671",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolutionary explanations of human diseases and implications for medicine and public health; scientific reasoning, hypothesis development and experimental predictions.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369671",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369671",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 311",
+      "catalogKey": "56:369978",
+      "credits": [
+        1,
+        1
+      ],
+      "description": "Career exploration and preparation in ecology and evolution through readings, guest speakers, discussions and professional skills practice.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369978",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369978",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 315",
+      "catalogKey": "56:370896",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Behavioral responses to disease in humans and other animals, including avoidance, social responses, parasite manipulation and epidemiological consequences.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Recommended preparation: BIOL 105, 150, 280 or 281; not a mandatory prerequisite.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370896",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370896",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 320",
+      "catalogKey": "56:370897",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ecological and evolutionary interactions of plants with insect pollinators, including experimental design, insect identification and field observation.",
+      "prerequisites": [
+        [
+          "BIOL 150",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370897",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370897",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 330",
+      "catalogKey": "56:367272",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Laboratory and field identification of East Tennessee plants, including native, naturalized and invasive species, with conservation-related field trips.",
+      "prerequisites": [
+        [
+          "BIOL 101|BIOL 102|BIOL 105|BIOL 106|BIOL 113|BIOL 114|BIOL 115|BIOL 150|BIOL 160|BIOL 260|BIOL 280|EEB 304|EEB 305|EEB 306",
+          "Approved equivalent prerequisite (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Equivalent prerequisite preparation allowed; eight biology credits recommended. No credit for both EEB 330 and 330S.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367272",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367272",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 330S",
+      "catalogKey": "56:371300",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Laboratory and field identification of East Tennessee plants, including native, naturalized and invasive species, with conservation-related field trips.",
+      "prerequisites": [
+        [
+          "BIOL 101|BIOL 102|BIOL 105|BIOL 106|BIOL 113|BIOL 114|BIOL 115|BIOL 150|BIOL 160|BIOL 260|BIOL 280|EEB 304|EEB 305|EEB 306",
+          "Approved equivalent prerequisite (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Equivalent prerequisite preparation allowed; eight biology credits recommended. No credit for both EEB 330 and 330S.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371300",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371300",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 351",
+      "catalogKey": "56:367273",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Field and laboratory study of mushroom-forming fungi, identification using morphology and DNA, and practical ecology, microscopy and collection curation.",
+      "prerequisites": [
+        [
+          "BIOL 150|BIOL 114",
+          "Approved equivalent biology preparation (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Equivalent preparation accepted; two lecture hours and two two-hour laboratories. Catalog marks prerequisite DE (department enforced).",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367273",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367273",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 353",
+      "catalogKey": "56:367274",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Vertebrate diversity, identification, evolutionary relationships, ecology and adaptations; lab emphasizes regional birds, mammals, reptiles, amphibians and fishes.",
+      "prerequisites": [
+        [
+          "BIOL 150|BIOL 114",
+          "Approved equivalent biology preparation (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Equivalent preparation allowed. Three lecture hours and a three-hour lab.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367274",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367274",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 370",
+      "catalogKey": "56:367275",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolutionary approaches to behavior with applications to psychology, social science and the humanities.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 370; catalog refers to PSYC record.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367275",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=368660",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "PSYC 370"
+      ]
+    },
+    {
+      "code": "PSYC 370",
+      "catalogKey": "56:368660",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolutionary approaches to behavior with applications to psychology, social science and the humanities.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 370; catalog refers to PSYC record.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=368660",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=368660",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "EEB 370"
+      ]
+    },
+    {
+      "code": "EEB 400",
+      "catalogKey": "56:367276",
+      "credits": [
+        1,
+        2
+      ],
+      "description": "Faculty-supervised research projects.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat for up to eight credits; at most four count toward the biological sciences major.",
+      "condition": "Instructor consent required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367276",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367276",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 401",
+      "catalogKey": "56:370158",
+      "credits": [
+        1,
+        1
+      ],
+      "description": "Collections-based research in natural history, biodiversity, conservation, invasive species, paleontology and research ethics.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370158",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370158",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 402",
+      "catalogKey": "56:370900",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Wildlife disease ecology, parasite diversity and transmission, disease dynamics, surveillance, diagnostics, zoonosis prevention and One Health.",
+      "prerequisites": [
+        [
+          "MATH 125",
+          "Equivalent to MATH 125 (confirm with UTK); do not add another calculus class automatically"
+        ],
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with WFS 405. MATH 125 or equivalent; BIOL 260 or equivalent recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370900",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370667",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "WFS 405"
+      ]
+    },
+    {
+      "code": "WFS 405",
+      "catalogKey": "56:370667",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Wildlife disease ecology, parasite diversity and transmission, disease dynamics, surveillance, diagnostics, zoonosis prevention and One Health.",
+      "prerequisites": [
+        [
+          "MATH 125",
+          "Equivalent to MATH 125 (confirm with UTK); do not add another calculus class automatically"
+        ],
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with WFS 405. MATH 125 or equivalent; BIOL 260 or equivalent recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370667",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370667",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "EEB 402"
+      ]
+    },
+    {
+      "code": "EEB 403",
+      "catalogKey": "56:370502",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Cancer biology across cellular, organismal and population scales using evolutionary and genetic principles.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "BIOL 240 and/or 280 recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370502",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370502",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 404",
+      "catalogKey": "56:367277",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Energy and nutrient movement through ecosystems, using ecological literature and scientific synthesis across species, populations and communities.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367277",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367277",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 406",
+      "catalogKey": "56:369033",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Difference-equation and differential-equation models of living systems.",
+      "prerequisites": [
+        [
+          "MATH 142|MATH 148|MATH 152",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with MATH 405; its catalog record supplies the prerequisite and Volunteer Core designation.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369033",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367987",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "MATH 405"
+      ]
+    },
+    {
+      "code": "MATH 405",
+      "catalogKey": "56:367987",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Difference-equation and differential-equation models of living systems.",
+      "prerequisites": [
+        [
+          "MATH 142|MATH 148|MATH 152",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with MATH 405; its catalog record supplies the prerequisite and Volunteer Core designation.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367987",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367987",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "EEB 406"
+      ]
+    },
+    {
+      "code": "EEB 407",
+      "catalogKey": "56:367278",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Written thesis and oral presentation of supervised student research.",
+      "prerequisites": [
+        [
+          "EEB 400",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "Restricted to Biological Sciences majors in the honors EEB concentration.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367278",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367278",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 409",
+      "catalogKey": "56:367279",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Contemporary ecology, behavior and evolution research, with social and ethical implications, oral presentation and literature-based essay.",
+      "prerequisites": [
+        [
+          "ENGL 102|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "May repeat with instructor consent for up to nine credits.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367279",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367279",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 410",
+      "catalogKey": "56:370159",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Organismal development in relation to environmental interactions and evolutionary history.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370159",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370159",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 411",
+      "catalogKey": "56:369272",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Research statistics for ecology and evolution, including study design, hypothesis testing, estimation, linear and generalized linear models, likelihood and permutation methods.",
+      "prerequisites": [
+        [
+          "MATH 141|MATH 151",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369272",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369272",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 413",
+      "catalogKey": "56:367280",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Connections between developmental biology, ecology, evolution and physiology and human culture, art and aesthetic experience.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with UNST 413.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367280",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367280",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "UNST 413"
+      ]
+    },
+    {
+      "code": "EEB 414",
+      "catalogKey": "56:367281",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Structure and development of vascular plant cells, tissues and organs, emphasizing seed plants.",
+      "prerequisites": [
+        [
+          "BIOL 113,BIOL 114|BIOL 150,BIOL 160",
+          "Approved equivalent biology preparation (confirm with UTK)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Equivalent biology preparation allowed.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367281",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367281",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 415",
+      "catalogKey": "56:367282",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Field ecological research methods, sampling, experimental design, statistical analysis and scientific reporting.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ],
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Four lab hours and three required weekend field trips.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367282",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367282",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 415R",
+      "catalogKey": "56:370160",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Field ecological research methods, sampling, experimental design, statistical analysis and scientific reporting.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ],
+        [
+          "ENGL 102|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Four lab hours and three required weekend field trips.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370160",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370160",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 416",
+      "catalogKey": "56:370904",
+      "credits": [
+        2,
+        2
+      ],
+      "description": "Greenhouse internship applying botany, plant collection management, integrated pest management and greenhouse equipment upkeep.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading.",
+      "condition": "Instructor permission required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370904",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370904",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 419",
+      "catalogKey": "56:369800",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ecological and human consequences of environmental change, such as climate shifts, fragmentation, invasive species and pollution.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369800",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369800",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 420",
+      "catalogKey": "56:369979",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Fungal ecology and evolution using molecular evidence and scientific literature, including genetic, taxonomic and functional diversity.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369979",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369979",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 422",
+      "catalogKey": "56:369980",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Landscape-scale ecological patterns, processes and methods applied to sustainability, conservation and resource management.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369980",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369980",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 423",
+      "catalogKey": "56:369981",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Structured collaborative decision-making for conservation plans, including online discussion, planning exercises and evaluation of published plans.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369981",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369981",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 424",
+      "catalogKey": "56:369034",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolution and diversity of land plants, identification, terminology and evolutionary trends through lecture and practical labs.",
+      "prerequisites": [
+        [
+          "BIOL 102|BIOL 114|BIOL 150",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Two lecture hours and a two-hour laboratory.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369034",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369034",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 425",
+      "catalogKey": "56:369982",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Climate change impacts on biodiversity, proposed responses and public communication of biological climate science.",
+      "prerequisites": [
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ],
+        [
+          "BIOL 260,BIOL 269",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369982",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369982",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 426",
+      "catalogKey": "56:367283",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Evolutionary and ecological relationships between plants and animals, including herbivory, pollination and seed dispersal, with experimental design and scientific writing.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367283",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367283",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 430",
+      "catalogKey": "56:369983",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Biological invasions: their origins, ecology, evolution, impacts, prevention, detection and management through case studies.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369983",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369983",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 432",
+      "catalogKey": "56:370503",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Population genetics and genomic data analysis for conservation of wild populations, including computational methods.",
+      "prerequisites": [
+        [
+          "BIOL 101,BIOL 102|BIOL 101,BIOL 105|BIOL 101,BIOL 106|BIOL 101,BIOL 113|BIOL 101,BIOL 114|BIOL 101,BIOL 115|BIOL 101,BIOL 150|BIOL 101,BIOL 158|BIOL 101,BIOL 160|BIOL 101,BIOL 168|BIOL 101,BIOL 260|BIOL 101,BIOL 280|BIOL 101,SNR 250|BIOL 101,FORS 215|BIOL 102,BIOL 105|BIOL 102,BIOL 106|BIOL 102,BIOL 113|BIOL 102,BIOL 114|BIOL 102,BIOL 115|BIOL 102,BIOL 150|BIOL 102,BIOL 158|BIOL 102,BIOL 160|BIOL 102,BIOL 168|BIOL 102,BIOL 260|BIOL 102,BIOL 280|BIOL 102,SNR 250|BIOL 102,FORS 215|BIOL 105,BIOL 106|BIOL 105,BIOL 113|BIOL 105,BIOL 114|BIOL 105,BIOL 115|BIOL 105,BIOL 150|BIOL 105,BIOL 158|BIOL 105,BIOL 160|BIOL 105,BIOL 168|BIOL 105,BIOL 260|BIOL 105,BIOL 280|BIOL 105,SNR 250|BIOL 105,FORS 215|BIOL 106,BIOL 113|BIOL 106,BIOL 114|BIOL 106,BIOL 115|BIOL 106,BIOL 150|BIOL 106,BIOL 158|BIOL 106,BIOL 160|BIOL 106,BIOL 168|BIOL 106,BIOL 260|BIOL 106,BIOL 280|BIOL 106,SNR 250|BIOL 106,FORS 215|BIOL 113,BIOL 114|BIOL 113,BIOL 115|BIOL 113,BIOL 150|BIOL 113,BIOL 158|BIOL 113,BIOL 160|BIOL 113,BIOL 168|BIOL 113,BIOL 260|BIOL 113,BIOL 280|BIOL 113,SNR 250|BIOL 113,FORS 215|BIOL 114,BIOL 115|BIOL 114,BIOL 150|BIOL 114,BIOL 158|BIOL 114,BIOL 160|BIOL 114,BIOL 168|BIOL 114,BIOL 260|BIOL 114,BIOL 280|BIOL 114,SNR 250|BIOL 114,FORS 215|BIOL 115,BIOL 150|BIOL 115,BIOL 158|BIOL 115,BIOL 160|BIOL 115,BIOL 168|BIOL 115,BIOL 260|BIOL 115,BIOL 280|BIOL 115,SNR 250|BIOL 115,FORS 215|BIOL 150,BIOL 158|BIOL 150,BIOL 160|BIOL 150,BIOL 168|BIOL 150,BIOL 260|BIOL 150,BIOL 280|BIOL 150,SNR 250|BIOL 150,FORS 215|BIOL 158,BIOL 160|BIOL 158,BIOL 168|BIOL 158,BIOL 260|BIOL 158,BIOL 280|BIOL 158,SNR 250|BIOL 158,FORS 215|BIOL 160,BIOL 168|BIOL 160,BIOL 260|BIOL 160,BIOL 280|BIOL 160,SNR 250|BIOL 160,FORS 215|BIOL 168,BIOL 260|BIOL 168,BIOL 280|BIOL 168,SNR 250|BIOL 168,FORS 215|BIOL 260,BIOL 280|BIOL 260,SNR 250|BIOL 260,FORS 215|BIOL 280,SNR 250|BIOL 280,FORS 215|SNR 250,FORS 215",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Two distinct courses from the fifteen listed alternatives; eight biology credits recommended. BIOL 158 and 168 are listed in prerequisites but absent from the current course index; confirm legacy equivalents.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370503",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370503",
+      "reviewed": false,
+      "unmapped": [
+        "BIOL 158",
+        "BIOL 168"
+      ],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 433",
+      "catalogKey": "56:367284",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Plant ecology concepts and research methods, including plant interactions, ecological processes, scientific literature, experimentation and data analysis.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ],
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "One required weekend field trip.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367284",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367284",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 435",
+      "catalogKey": "56:370349",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ecological and evolutionary context for physiological adaptation of animals and plants to environmental factors, including temperature, gases, water and nutrients.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370349",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370349",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 444",
+      "catalogKey": "56:370166",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Tennessee fish communities, field and laboratory identification, and mechanisms underlying fish diversity.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "BIOL 260 recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370166",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370166",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 445",
+      "catalogKey": "56:371227",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Population-genetic models for evolution of measurable traits such as morphology, life history and behavior.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Calculus I recommended; population genetics strongly recommended, preferably EEB 432.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371227",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371227",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 450",
+      "catalogKey": "56:367285",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Animal and human behavior, scientific questions about behavioral evolution and function, research skills, data presentation and teamwork.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 450.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367285",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367285",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "PSYC 450"
+      ]
+    },
+    {
+      "code": "EEB 451",
+      "catalogKey": "56:369984",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ethical issues in biological research, including animal research, conservation, vulnerable populations, resource allocation, genetic engineering and intellectual property.",
+      "prerequisites": [
+        [
+          "ENGL 102|ENGL 112|ENGL 132|ENGL 298",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369984",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369984",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 454",
+      "catalogKey": "56:369019",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Animal signaling and communication, including information, development, mechanisms, evolutionary function, social behavior and human language.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 454. A course in animal behavior is recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369019",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369021",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "PSYC 454"
+      ]
+    },
+    {
+      "code": "PSYC 454",
+      "catalogKey": "56:369021",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Animal signaling and communication, including information, development, mechanisms, evolutionary function, social behavior and human language.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 454. A course in animal behavior is recommended.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369021",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369021",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "EEB 454"
+      ]
+    },
+    {
+      "code": "EEB 459",
+      "catalogKey": "56:367286",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Practical introduction to observing and experimentally investigating animal behavior.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Cross-listed with PSYC 459. EEB 450 recommended, not required.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367286",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367286",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "PSYC 459"
+      ]
+    },
+    {
+      "code": "EEB 461",
+      "catalogKey": "56:367287",
+      "credits": [
+        1,
+        3
+      ],
+      "description": "Variable special topics in organismal biology.",
+      "prerequisites": [
+        [
+          "BIOL 280",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "May repeat when the topic differs; up to 12 credits.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367287",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367287",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 464",
+      "catalogKey": "56:369010",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Large-scale evolutionary change, speciation, extinction, selection and hypothesis testing, including human evolution.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369010",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369010",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 465",
+      "catalogKey": "56:369801",
+      "credits": [
+        1,
+        3
+      ],
+      "description": "Variable special topics in ecology.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat when the topic differs; up to 12 credits.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369801",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369801",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 466",
+      "catalogKey": "56:369802",
+      "credits": [
+        1,
+        3
+      ],
+      "description": "Variable special topics in evolutionary biology.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat when the topic differs; up to 12 credits.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369802",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369802",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 469",
+      "catalogKey": "56:369803",
+      "credits": [
+        1,
+        3
+      ],
+      "description": "Variable conservation topics spanning populations, communities and ecosystems.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat when the topic differs; up to 12 credits.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369803",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369803",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 471",
+      "catalogKey": "56:370167",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Large-scale patterns and processes in aquatic environments, human impacts on biodiversity, and quantitative analysis of public aquatic datasets.",
+      "prerequisites": [],
+      "corequisites": [
+        [
+          "EEB 411|STAT 251",
+          "Instructor permission (confirm)"
+        ]
+      ],
+      "note": "Instructor permission is an alternative to the listed corequisites.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370167",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370167",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 473",
+      "catalogKey": "56:367288",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Taxonomy, evolution, ecology, geography and anatomy of reptiles and amphibians.",
+      "prerequisites": [
+        [
+          "BIOL 250|BIOL 260",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "Three lecture hours and one lab. BIOL 250 is listed but absent from the current course index; confirm legacy equivalents.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367288",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367288",
+      "reviewed": false,
+      "unmapped": [
+        "BIOL 250"
+      ],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 474",
+      "catalogKey": "56:367289",
+      "credits": [
+        4,
+        4
+      ],
+      "description": "Fish diversity and evolutionary relationships, morphology, ecology and identification through lecture and laboratory, emphasizing eastern North America.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "BIOL 260 recommended; two hours and two labs.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367289",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367289",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 475",
+      "catalogKey": "56:369672",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Mathematical modeling concepts in biology, interpreting model types and research literature that applies them.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369672",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369672",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 476",
+      "catalogKey": "56:370168",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Ecological theory and modeling for understanding complex ecological systems, designing research and guiding conservation decisions.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ],
+        [
+          "MATH 142|MATH 152",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "May repeat when the topic differs for up to six credits. Catalog wording interpreted as BIOL 260 plus either listed calculus course.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370168",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370168",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 479",
+      "catalogKey": "56:370758",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Research capstone in nucleic acid isolation, sample preparation, sequencing methods and data analysis, with scientific reports and presentations.",
+      "prerequisites": [
+        [
+          "BIOL 220,BIOL 229,BIOL 240",
+          "Instructor permission (confirm)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with MICR 479. MICR 321 and 329 recommended; instructor permission is an alternative to the listed prerequisites.",
+      "condition": "Senior standing required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370758",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369830",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "MICR 479"
+      ]
+    },
+    {
+      "code": "MICR 479",
+      "catalogKey": "56:369830",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Research capstone in nucleic acid isolation, sample preparation, sequencing methods and data analysis, with scientific reports and presentations.",
+      "prerequisites": [
+        [
+          "BIOL 220,BIOL 229,BIOL 240",
+          "Instructor permission (confirm)"
+        ]
+      ],
+      "corequisites": [],
+      "note": "Cross-listed with MICR 479. MICR 321 and 329 recommended; instructor permission is an alternative to the listed prerequisites.",
+      "condition": "Senior standing required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369830",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369830",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": [
+        "EEB 479"
+      ]
+    },
+    {
+      "code": "EEB 481",
+      "catalogKey": "56:369985",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Global and regional bird diversity, evolution, ecology, biogeography, identification by appearance, sound and behavior, and natural history collections.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369985",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369985",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 482",
+      "catalogKey": "56:370760",
+      "credits": [
+        2,
+        2
+      ],
+      "description": "Live bird colony husbandry, handling, welfare and health monitoring, recordkeeping, animal-care training and potential research assistance.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading.",
+      "condition": "Instructor permission required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370760",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370760",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 484",
+      "catalogKey": "56:367290",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Biodiversity patterns and loss, threats and effectiveness of conservation strategies, including relevant professional applications.",
+      "prerequisites": [
+        [
+          "BIOL 260",
+          null
+        ]
+      ],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367290",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367290",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 485",
+      "catalogKey": "56:369986",
+      "credits": [
+        3,
+        3
+      ],
+      "description": "Human relationships with environments, including decision-making around plant and animal use and sustainable management.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369986",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369986",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 486",
+      "catalogKey": "56:370905",
+      "credits": [
+        1,
+        2
+      ],
+      "description": "Practical bioinformatics tools including software version control, Linux shell and R.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading; may repeat up to two credits. Catalog notes departmental committee curriculum review.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370905",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370905",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 489",
+      "catalogKey": "56:370762",
+      "credits": [
+        1,
+        2
+      ],
+      "description": "Bird field research methods such as nest and chick monitoring, animal handling, welfare and health observation, recordkeeping and animal-care training.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading; may repeat up to three credits.",
+      "condition": "Instructor permission required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370762",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370762",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 490",
+      "catalogKey": "56:367291",
+      "credits": [
+        2,
+        2
+      ],
+      "description": "Departmental ecology, evolution and behavior research seminars with discussion of current research papers.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat four times; at most two credits count toward the major unless additional honors credit is approved.",
+      "condition": "Biological Sciences majors; sophomore standing or higher.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367291",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367291",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 492",
+      "catalogKey": "56:369805",
+      "credits": [
+        1,
+        9
+      ],
+      "description": "Individualized practical ecology, behavior, evolution and conservation experience in community, government or industry settings.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat with EEB undergraduate committee chair consent, up to nine credits.",
+      "condition": "Instructor permission and EEB professor approval required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369805",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369805",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 493",
+      "catalogKey": "56:367292",
+      "credits": [
+        1,
+        9
+      ],
+      "description": "Faculty-supervised independent study.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat up to nine credits; three count toward the major unless additional honors credit is approved.",
+      "condition": "Instructor consent required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367292",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=367292",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 494",
+      "catalogKey": "56:370761",
+      "credits": [
+        1,
+        2
+      ],
+      "description": "Herbarium internship in collecting, recording and databasing specimens of preserved plants and fungi.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading.",
+      "condition": "Instructor permission required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370761",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=370761",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 496",
+      "catalogKey": "56:369806",
+      "credits": [
+        1,
+        1
+      ],
+      "description": "Special-topic seminars in ecology and evolutionary biology.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "May repeat up to 12 credits; at most two count toward the major.",
+      "condition": "",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369806",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=369806",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    },
+    {
+      "code": "EEB 499",
+      "catalogKey": "56:371317",
+      "credits": [
+        0,
+        0
+      ],
+      "description": "Skills assessment demonstrating competence in ecology and evolutionary biology.",
+      "prerequisites": [],
+      "corequisites": [],
+      "note": "Satisfactory/no-credit grading.",
+      "condition": "EEB concentration and senior standing required.",
+      "source": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371317",
+      "descriptionSource": "https://catalog.utk.edu/preview_course_nopop.php?catoid=56&coid=371317",
+      "reviewed": true,
+      "unmapped": [],
+      "sameAs": []
+    }
+  ]
+}
