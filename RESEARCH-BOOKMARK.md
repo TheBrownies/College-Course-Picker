@@ -17,15 +17,15 @@
 | Graduate indexed courses | 4,527 |
 | Total indexed courses | 9,525 |
 | Indexed program/concentration/minor/certificate entries (combined) | 1,165 |
-| Captured program requirement records | 307 |
-| Individual course details in dedicated store | 136 |
-| Dedicated course description summaries | 135 |
-| Planner course records | 1,965 |
-| Planner course descriptions | 203 |
-| Planner enrollment records marked verified | 254 |
-| Directory course entries with known credit range (including zero) | 2,387 |
+| Captured program requirement records | 407 |
+| Individual course details in dedicated store | 137 |
+| Dedicated course description summaries | 136 |
+| Planner course records | 1,969 |
+| Planner course descriptions | 207 |
+| Planner enrollment records marked verified | 255 |
+| Directory course entries with known credit range (including zero) | 2,711 |
 
-The earlier chat mentioned 407 captured program pages, but only 307 distinct program-detail keys were found in the checked-in three files. Do not count missing or uncommitted pages as present. All directory entries are searchable; most are not individually reviewed or fully encoded as degree audits.
+The initial branch snapshot contained 307 program detail records. A concurrent upload added 100 (407 now present) and MATH 125 individual details. The subsequent combined commit preserved the EEB study and the other batch; these counts describe the merged repository, not the earlier snapshot. All directory entries are searchable; most are not individually reviewed or fully encoded as degree audits.
 
 ## EEB exceptions and follow-up
 
@@ -33,7 +33,7 @@ The earlier chat mentioned 407 captured program pages, but only 307 distinct pro
 - EEB 304's course page excludes it from the EEB concentration while the program lists it; retain the existing advisor-approval guard.
 - EEB 402 and WFS 405 require MATH 125 or approved equivalent (plus second composition). Do not automatically add MATH 125 when the equivalent needs approval. EEB 406/MATH 405 require MATH 142, 148 or 152; EEB 411 requires MATH 141 or 151, not STAT 201.
 - EEB 476 catalog wording is represented as BIOL 260 plus either MATH 142 or MATH 152; confirm if advising interpretation differs.
-- Cross-list pairs/groups are protected against duplicate selection, but automatic substitution of every alias into every program requirement is not yet comprehensively audited. Course credit caps, recurring credits, instructor permissions and other special restrictions are recorded as notes; not all are automatically enforced in the degree rule engine.
+- Cross-list pairs/groups are protected against duplicate selection with substitution support in the combined planner-rules module; application to every program-specific transcript-prefix or institutional sharing restriction is not comprehensively audited. Course credit caps, recurring credits, instructor permissions and other special restrictions are recorded as notes; not all are automatically enforced in the degree rule engine.
 - Exact course availability, grade thresholds outside the reviewed records, program-specific restrictions, and external transfer equivalencies still need independent review. Undergrad and grad codes must not be conflated.
 - The 70 EEB and five canonical source records are preserved in [catalog/review-eeb-2026-27.json](catalog/review-eeb-2026-27.json). The runtime changes are in index.html, catalog/index.js, catalog/course-details.js, and coverage.json.
 
@@ -44,3 +44,7 @@ The earlier chat mentioned 407 captured program pages, but only 307 distinct pro
 3. Run `node tools/qa.cjs`. This batch passed the complete mock-DOM test suite, including new EEB-specific tests and saved plan/import tests.
 4. Run `node tools/ui-qa.cjs` if a real Chromium executable is available. This execution environment's Chromium wrapper could not launch because its real executable was absent. Verify the live GitHub Pages deployment independently (search EEB 445 and inspect the newly reviewed EEB 406 requirements) before reporting deployment.
 5. Update this bookmark after each verified, committed batch. Do not mark a course review complete from a title-only index, or assert that an unreviewed program is complete.
+
+## Publication and concurrent-merge verification
+
+EEB application commit `1c5ebff85243026c1b95af8db7501a3779c5377f` deployed successfully via [GitHub Pages workflow](https://github.com/TheBrownies/College-Course-Picker/actions/runs/49650730781). Independently opened the live planner, found EEB 445 marked reviewed, and opened the EEB 406 undergraduate detail dialog confirming its new description and MATH 142 / 148 / 152 alternatives. No live user plan was modified. Subsequent commit `79155718b82e2d00977a043c478eaa34e58c8ea0` merges the EEB records with 100 more captured program descriptions and verified MATH 125 rules, course-equivalency and semester planning changes. Independent retrieval found all 75 source-linked EEB/canonical entries intact, with a total of 137 individual records; rerunning the combined `node tools/qa.cjs` suite against the merged code passed. The combined application deployment must also be checked separately before claiming it is live.
