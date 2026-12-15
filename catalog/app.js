@@ -62,23 +62,40 @@ function materializeCatalogCourse(key,quiet=false){
  }
  return c;
 }
-function activateCatalogProgram(key){
- let p=catalogProgramEntries().find(x=>x.key===key);if(!p||p.kind==='Progression plan')return;
- if(!data.rules.some(r=>r.p===p.path)){
-  if(!data.programs.some(x=>x.id===p.key)){data.programs.push({id:p.key,title:p.title,path:p.path,kind:p.kind,url:p.url,status:p.draft?'partial':'index'})}
-  else {let old=data.programs.find(x=>x.id===p.key);if(!old.path)old.path=p.path}
-  // Only create records for a previously untracked program. Preserve manual-check indices.
-  let groupNo=0;
-  for(const g of p.draft?.groups||[]){
-   let ids=[],unavailable=[];
-   for(const k of g.keys){const c=materializeCatalogCourse(k,true);if(c)ids.push(c.id);else unavailable.push(utkCourseIndex.get(k)?.[1]||k)}
-   ids=[...new Set(ids)];if(!ids.length)continue;
-   const mode=unavailable.length?'reference':g.mode;
-   data.rules.push({p:p.path,n:'Catalog: '+g.heading+' ('+(++groupNo)+')',label:g.heading,mode,t:mode==='reference'?0:g.target,cs:ids,cap:[],partial:true,catalogDraft:true,sourceProgram:p.key,url:p.url,note:g.note+(unavailable.length?' Conflicting or unavailable course records: '+unavailable.join(', ')+'.':''),...(mode==='reference'?{catalogReference:true}:{})});
-  }
-  // Every generated degree requires review of the full requirements; never show complete.
-  data.rules.push({p:p.path,n:'Remaining catalog requirements and institutional conditions',mode:'manual',t:1,cs:[],cap:[],partial:true,unmapped:true,catalogDraft:true,url:p.url,note:p.draft?'The source groups above are preliminary. Review catalog policies, prerequisites, alternatives, credit allocation, repeats, residency and grades before treating the program as complete.':'Only the official program directory entry has been retrieved. The full requirements have not yet been encoded; the planner cannot certify this pathway.'});
+function ensureCatalogProgramRules(p){
+ if(!p||p.kind==='Progression plan')return;
+ const rules=data.rules.filter(r=>r.p===p.path);
+ if(rules.some(r=>!r.catalogDraft))return; // Preserve existing reviewed/custom mappings.
+ let info=data.programs.find(x=>x.id===p.key);
+ if(!info){info={id:p.key,title:p.title,path:p.path,kind:p.kind,url:p.url,status:p.draft?'partial':'index'};data.programs.push(info)}
+ else{if(!info.path)info.path=p.path;if(p.draft&&info.status==='index')info.status='partial'}
+ // Only add groups to newly tracked or formerly index-only programs. A new
+ // capture cannot overwrite hand-reviewed groups or a student's selections.
+ if(p.draft&&!rules.some(r=>r.catalogDraft&&!r.unmapped)){
+   let groupNo=0;
+   for(const g of p.draft.groups||[]){
+    let ids=[],unavailable=[];
+    for(const k of g.keys){const c=materializeCatalogCourse(k,true);if(c)ids.push(c.id);else unavailable.push(utkCourseIndex.get(k)?.[1]||k)}
+    ids=[...new Set(ids)];if(!ids.length)continue;
+    const mode=unavailable.length?'reference':g.mode;
+    data.rules.push({p:p.path,n:'Catalog: '+g.heading+' ('+(++groupNo)+')',label:g.heading,mode,t:mode==='reference'?0:g.target,cs:ids,cap:[],partial:true,catalogDraft:true,sourceProgram:p.key,url:p.url,note:g.note+(unavailable.length?' Conflicting or unavailable course records: '+unavailable.join(', ')+'.':''),...(mode==='reference'?{catalogReference:true}:{})});
+   }
  }
+ let missing=rules.find(r=>r.catalogDraft&&r.unmapped);
+ const note=p.draft?'The source groups above are preliminary. Review catalog policies, prerequisites, alternatives, credit allocation, repeats, residency and grades before treating the program as complete.':'Only the official program directory entry has been retrieved. The full requirements have not yet been encoded; the planner cannot certify this pathway.';
+ if(missing){missing.note=note;missing.sourceProgram=p.key}
+ else data.rules.push({p:p.path,n:'Remaining catalog requirements and institutional conditions',mode:'manual',t:1,cs:[],cap:[],partial:true,unmapped:true,catalogDraft:true,sourceProgram:p.key,url:p.url,note});
+}
+function refreshCatalogCheckpoints(){
+ // Improve existing records with newly captured source evidence, without rewriting
+ // a student's custom credit choices or certified course facts.
+ for(const c of data.courses){const key=courseRecordKey(c),row=utkCourseIndex.get(key);if(row&&c.unknown&&row[3]!=null){c.h=row[3];c.max=row[4]??row[3];c.unknown=false;if(row[6])c.creditSource=catalogUrl(row[6],'program')}}
+ const entries=catalogProgramEntries();
+ for(const path of priorityPaths){const p=entries.find(e=>e.path===path);if(p&&p.draft&&data.rules.some(r=>r.p===path&&r.catalogDraft&&r.unmapped)&&!data.rules.some(r=>r.p===path&&!r.catalogDraft))ensureCatalogProgramRules(p)}
+}
+function activateCatalogProgram(key){
+ const p=catalogProgramEntries().find(x=>x.key===key);if(!p||p.kind==='Progression plan')return;
+ ensureCatalogProgramRules(p);
  if(!priorityPaths.includes(p.path))priorityPaths.push(p.path);focus=p.path;render();
 }
 function viewCatalogProgram(key){
