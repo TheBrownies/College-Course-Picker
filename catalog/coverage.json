@@ -11,10 +11,14 @@
   "programReferenceCourses": 3860,
   "encodedGroups": 105,
   "referenceGroups": 2983,
-  "individualCourseDetails": 64,
-  "individualCourseDescriptions": 63,
-  "individualDependencyReviewed": 59,
-  "individualUnmappedDependencyRecords": 3,
+  "individualCourseDetails": 137,
+  "individualCourseDescriptions": 136,
+  "individualDependencyReviewed": 130,
+  "individualUnmappedDependencyRecords": 5,
   "additionalCreditConflicts": 6,
-  "lastProgramBatch": 100
+  "lastProgramBatch": 100,
+  "plannerCourseRecords": 1969,
+  "plannerCourseDescriptions": 207,
+  "plannerEnrollmentReviewed": 255,
+  "courseCreditsKnown": 2711
 }
