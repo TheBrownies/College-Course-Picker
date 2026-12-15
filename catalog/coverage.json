@@ -1,22 +1,20 @@
 {
   "programIndex": 1165,
-  "programDetails": 307,
+  "programDetails": 407,
   "courseIndex": 9525,
   "courseIndexByLevel": {
     "undergraduate": 4998,
     "graduate": 4527
   },
-  "creditEvidence": 2377,
+  "creditEvidence": 2705,
   "creditConflicts": 12,
-  "programReferenceCourses": 3309,
-  "encodedGroups": 58,
-  "referenceGroups": 2793,
-  "individualCourseDetails": 136,
-  "individualCourseDescriptions": 135,
-  "individualDependencyReviewed": 129,
-  "individualUnmappedDependencyRecords": 5,
-  "plannerCourseRecords": 1965,
-  "plannerCourseDescriptions": 203,
-  "plannerEnrollmentReviewed": 254,
-  "courseCreditsKnown": 2387
+  "programReferenceCourses": 3860,
+  "encodedGroups": 105,
+  "referenceGroups": 2983,
+  "individualCourseDetails": 64,
+  "individualCourseDescriptions": 63,
+  "individualDependencyReviewed": 59,
+  "individualUnmappedDependencyRecords": 3,
+  "additionalCreditConflicts": 6,
+  "lastProgramBatch": 100
 }
